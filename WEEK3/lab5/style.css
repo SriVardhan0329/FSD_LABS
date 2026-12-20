@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+/* Button Styling */
+.mybutton {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Button Hover */
+.mybutton:hover {
+    background-color: green;
+}
+
+/* Animated Box */
+.box {
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+    margin: 50px auto;
+    border-radius: 10px;
+
+    animation: move 2s ease-in-out infinite;
+}
+
+/* Keyframes Animation */
+@keyframes move {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        background-color: orange;
+    }
+
+    50% {
+        transform: translateY(-40px) rotate(180deg);
+        background-color: red;
+    }
+
+    100% {
+        transform: translateY(0) rotate(360deg);
+        background-color: orange;
+    }
+}

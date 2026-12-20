@@ -1,0 +1,56 @@
+
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: darkblue;
+    padding: 15px;
+}
+
+/* Navigation Links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+/* Hover Effect */
+.navbar a:hover {
+    background-color: skyblue;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Content Section */
+.content {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+}

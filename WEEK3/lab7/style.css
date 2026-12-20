@@ -1,0 +1,53 @@
+
+/* Basic Styling */
+body {
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+/* Heading Styling */
+h1 {
+    color: darkblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+/* Font Properties */
+.para1 {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Text Alignment and Decoration */
+.para2 {
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+/* Text Formatting */
+.para3 {
+    text-align: justify;
+    text-decoration: overline;
+    text-transform: capitalize;
+}
+
+/* Letter and Word Spacing */
+.para4 {
+    letter-spacing: 3px;
+    word-spacing: 8px;
+    color: blue;
+}
+
+/* Google Font */
+.google {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    color: purple;
+}
